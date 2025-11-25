@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-dotenv
+openai
+anthropic
+google-generativeai
+groq
+pydantic
+python-multipart
+sqlalchemy
+# psycopg2-binary  # Only needed for PostgreSQL - uncomment if using PostgreSQL

@@ -1,0 +1,29 @@
+.model-selector {
+    position: relative;
+  }
+  
+  .model-select {
+    appearance: none;
+    background-color: #2f2f2f;
+    border: 1px solid #4f4f4f;
+    border-radius: 8px;
+    color: #ececec;
+    padding: 8px 36px 8px 12px;
+    font-size: 14px;
+    cursor: pointer;
+    min-width: 250px;
+  }
+  
+  .model-select:hover {
+    background-color: #3f3f3f;
+  }
+  
+  .model-select:focus {
+    outline: none;
+    border-color: #6e6e6e;
+  }
+  
+  .model-select option {
+    background-color: #2f2f2f;
+    color: #ececec;
+  }
